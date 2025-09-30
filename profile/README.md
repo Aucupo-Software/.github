@@ -1,7 +1,7 @@
-# 🌐 Aucupo Software
+## <img width="100" height="100" alt="aucupo_logo" src="https://github.com/user-attachments/assets/26f594fb-334c-467c-b36f-cb2c07be7417" />
 
-Welcome to **Aucupo Software** — a software house specialized in **Java backend systems** for the telecommunications industry and beyond.  
-We deliver robust solutions for large-scale systems, cloud optimization, and modern digital platforms.  
+### Welcome to **Aucupo Software** — a software house specialized in **Java backend systems** for the telecommunications industry and beyond.  
+### We deliver robust solutions for large-scale systems, cloud optimization, and modern digital platforms.  
 
 ---
 
