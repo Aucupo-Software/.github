@@ -46,13 +46,4 @@ We provide strategic support for:
 
 ---
 
-## 📬 Get in Touch
-
-We’d love to hear from you!  
-- 🌍 Website: [coming soon]  
-- 💼 LinkedIn: [coming soon]  
-- ✉️ Contact: [info@aucupo.com]  
-
----
-
 🔹 *Aucupo Software — powering communication, optimizing infrastructure, and scaling businesses.*
